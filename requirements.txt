@@ -1,0 +1,4 @@
+wheel
+packaging
+pygit2
+torchruntime==1.29.0
